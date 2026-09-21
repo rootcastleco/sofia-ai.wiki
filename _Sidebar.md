@@ -8,7 +8,9 @@
 * [[System-Architecture]]
 * [[Safety-Gate-&-Policy-Engine]]
 
-#### Scientific Foundations
+#### Scientific AI & Learning
+* [[Assembly-Neural-Engine]]
+* [[Automatic-Fine-Tuning]]
 * [[Multi-Domain-Signal-Processing]]
 * [[Digital-Signal-Processing]]
 * [[Quantum-Computing-Emulation]]
