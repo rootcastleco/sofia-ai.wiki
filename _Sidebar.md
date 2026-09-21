@@ -4,6 +4,7 @@
 
 #### Architecture & Core
 * [[Home]]
+* [[AI-Engine-&-Copilot]]
 * [[System-Architecture]]
 * [[Safety-Gate-&-Policy-Engine]]
 
