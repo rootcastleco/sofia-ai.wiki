@@ -9,7 +9,9 @@
 * [[Safety-Gate-&-Policy-Engine]]
 
 #### Scientific Foundations
+* [[Multi-Domain-Signal-Processing]]
 * [[Digital-Signal-Processing]]
+* [[Quantum-Computing-Emulation]]
 * [[Condition-Monitoring-&-Machine-Health]]
 
 #### Edge & Hardware
